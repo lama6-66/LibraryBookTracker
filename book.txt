@@ -1,0 +1,9 @@
+Desert Dreams:Ahmad Al-Fayez:9781234567890:3
+Silent Oasis:Layla Nasser:9781234567891:5
+Moon Over Petra:Sara Khalid:9781234567892:4
+Sands of Time:Fadi Al-Mansour:9781234567893:2
+The Hidden Bazaar:Hana Al-Rashid:9781234567894:6
+Practice:Brian Goetz:9780321349606:3
+Java Basics:Ahmed:5
+Python Guide:Sarah:9781111111111:10
+Java:Ahmed:1234567890123:5
